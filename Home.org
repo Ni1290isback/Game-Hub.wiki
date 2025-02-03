@@ -1,0 +1,11 @@
+Welcome to the Game-Hub wiki!
+* My First Game Upload
+Welcome to the first step of my game development journey! 🎮🚀
+
+This repository marks a significant milestone where I’ve uploaded my very first game to GitHub. It’s a small, experimental project, but it’s the result of a lot of learning, coding, and problem-solving. As someone passionate about development, this upload represents not just the game itself, but also my commitment to learning and growing as a developer.
+
+* *About the Game*
+This game is built using C. It’s a simple game with room for more complexity as I continue to enhance the project.
+
+* *Why Upload It?*
+The purpose of this upload is to share my progress, get feedback, and document my work as I continue developing my skills. I’ve learned a ton from this project, and I’m excited to keep building. By making this available, I hope to connect with other developers who are on a similar path and perhaps collaborate or learn from each other.
